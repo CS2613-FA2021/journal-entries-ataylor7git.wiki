@@ -19,4 +19,8 @@ Layout:
 
 ## I/O
 ### References
-[Your Guide to the Python print() Fucntion](https://realpython.com/python-print/)
+[Your Guide to the Python print() Function](https://realpython.com/python-print/)
+
+## Extra Notes
+### References
+[PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
