@@ -1,9 +1,18 @@
 ## Introduction
 Layout:
+1. Syntax & Semantics
 1. Object Oriented Programming
-1. Conditional Statements
+1. Conditional Statements & Loops
 1. I/O
 1. Extra Notes
+
+## Syntax & Semantics
+### References
+[Negation in Python](https://stackoverflow.com/questions/6117733/negation-in-python)
+
+[Python Main Function & Method Example: Understand __main__](https://www.guru99.com/learn-python-main-function-with-examples-understand-main.html#:~:text=Python%20main%20function%20is%20a,it%20imported%20as%20a%20module.)
+
+[Python Number Formatting Examples](https://queirozf.com/entries/python-number-formatting-examples)
 
 ## Object Oriented Programming
 ### References
@@ -13,13 +22,21 @@ Layout:
 
 [How to Inherit Class From Different File](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
 
-## Conditional Statements
+## Conditional Statements & Loops
 ### References
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
+
+[Loops](https://www.learnpython.org/en/Loops)
+
+[Replacements for Switch Statement in Python](https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python)
 
 ## I/O
 ### References
 [Your Guide to the Python print() Function](https://realpython.com/python-print/)
+
+[Python User Input](https://www.w3schools.com/python/python_user_input.asp)
+
+[How Can I Read Inputs as Numbers?](https://stackoverflow.com/questions/20449427/how-can-i-read-inputs-as-numbers)
 
 ## Extra Notes
 ### References
