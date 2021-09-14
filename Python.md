@@ -22,6 +22,8 @@ Layout:
 
 [How to Inherit Class From Different File](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
 
+[TypeError: method() takes 0 positional arguments but 1 was given](https://stackoverflow.com/questions/18884782/typeerror-worker-takes-0-positional-arguments-but-1-was-given)
+
 ## Conditional Statements & Loops
 ### References
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
