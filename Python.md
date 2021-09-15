@@ -2,6 +2,7 @@
 Layout:
 1. Syntax & Semantics
 1. Object Oriented Programming
+1. Data Structures
 1. Conditional Statements & Loops
 1. I/O
 1. Extra Notes
@@ -23,6 +24,16 @@ Layout:
 [How to Inherit Class From Different File](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
 
 [TypeError: method() takes 0 positional arguments but 1 was given](https://stackoverflow.com/questions/18884782/typeerror-worker-takes-0-positional-arguments-but-1-was-given)
+
+## Data Structures
+### References
+[Python Lists](https://www.w3schools.com/python/python_lists.asp)
+
+[Python - Add List Items](https://www.w3schools.com/python/python_lists_add.asp)
+
+[Python - Remove List Items](https://www.w3schools.com/python/python_lists_remove.asp)
+
+[Python - Access List Items](https://www.w3schools.com/python/python_lists_access.asp)
 
 ## Conditional Statements & Loops
 ### References
