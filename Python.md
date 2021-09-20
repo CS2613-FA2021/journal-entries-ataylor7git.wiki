@@ -35,6 +35,10 @@ Layout:
 
 [Python - Access List Items](https://www.w3schools.com/python/python_lists_access.asp)
 
+[Python: How to get first N characters in a string?](https://thispointer.com/python-how-to-get-first-n-characters-in-a-string/#:~:text=Get%20the%20first%20character%20of,in%20the%20%5B%5D%20operator%20i.e.&text=It%20returned%20a%20copy%20of,content%20or%20print%20it%20etc.)
+
+[Inserting Values Into Strings](https://matthew-brett.github.io/teaching/string_formatting.html)
+
 ## Conditional Statements & Loops
 ### References
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
@@ -50,6 +54,8 @@ Layout:
 [Python User Input](https://www.w3schools.com/python/python_user_input.asp)
 
 [How Can I Read Inputs as Numbers?](https://stackoverflow.com/questions/20449427/how-can-i-read-inputs-as-numbers)
+
+[Why is This printing 'None' in the Output?](https://stackoverflow.com/questions/28812851/why-is-this-printing-none-in-the-output)
 
 ## Extra Notes
 ### References
