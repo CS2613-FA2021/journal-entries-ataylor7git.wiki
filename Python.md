@@ -37,7 +37,15 @@ Layout:
 
 [Python: How to get first N characters in a string?](https://thispointer.com/python-how-to-get-first-n-characters-in-a-string/#:~:text=Get%20the%20first%20character%20of,in%20the%20%5B%5D%20operator%20i.e.&text=It%20returned%20a%20copy%20of,content%20or%20print%20it%20etc.)
 
+[Python String split() Method](https://www.w3schools.com/python/ref_string_split.asp)
+
+[How to Replace Characters in a String in Python](https://www.kite.com/python/answers/how-to-replace-characters-in-a-string-in-python)
+
 [Inserting Values Into Strings](https://matthew-brett.github.io/teaching/string_formatting.html)
+
+[How to Get the Indices of All Occurrences of an Element in a List in Python](https://www.kite.com/python/answers/how-to-get-the-indices-of-all-occurrences-of-an-element-in-a-list-in-python)
+
+[Python - Add Dictionary Items](https://www.w3schools.com/python/python_dictionaries_add.asp)
 
 ## Conditional Statements & Loops
 ### References
