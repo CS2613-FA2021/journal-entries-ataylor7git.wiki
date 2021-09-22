@@ -83,5 +83,12 @@ Layout:
 [Getting Started Unit Testing with Pytest](https://towardsdatascience.com/getting-started-unit-testing-with-pytest-9cba6d366d61)
 
 ## Extra Notes
+Python uses a style guide that differs slightly from familiar languages such as Java or C. In Python, the generally accepted style guide names variables and functions by using lowercase and using underscores between words.
+
+Ex:
+```Python
+def function_name():
+    variable_name = 0
+```
 ### References
 [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
