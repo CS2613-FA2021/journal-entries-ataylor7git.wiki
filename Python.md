@@ -5,6 +5,7 @@ Layout:
 1. Data Structures
 1. Conditional Statements & Loops
 1. I/O
+1. Unit Testing
 1. Extra Notes
 
 ## Syntax & Semantics
@@ -47,6 +48,18 @@ Layout:
 
 [Python - Add Dictionary Items](https://www.w3schools.com/python/python_dictionaries_add.asp)
 
+[How to Iterate Through a Dictionary in Python](https://realpython.com/iterate-through-dictionary-python/)
+
+[How to Use len(dictionary) Inside a For Loop in Python?](https://stackoverflow.com/questions/52718289/how-to-use-lendictionary-inside-a-for-loop-in-python)
+
+[Python : How to Check if an item exists in list ? | Search by Value or Condition](https://thispointer.com/python-how-to-check-if-an-item-exists-in-list-search-by-value-or-condition/)
+
+[Python String Append Example](https://www.javacodegeeks.com/2019/04/python-string-append-example.html#:~:text=In%20Python%2C%20string%20is%20an,appending%20the%20strings%20with%20space.)
+
+[Delete an Element From a Dictionary](https://stackoverflow.com/questions/5844672/delete-an-element-from-a-dictionary)
+
+[Python Count Items in Dict Value That is a List](https://stackoverflow.com/questions/16864941/python-count-items-in-dict-value-that-is-a-list)
+
 ## Conditional Statements & Loops
 ### References
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
@@ -64,6 +77,10 @@ Layout:
 [How Can I Read Inputs as Numbers?](https://stackoverflow.com/questions/20449427/how-can-i-read-inputs-as-numbers)
 
 [Why is This printing 'None' in the Output?](https://stackoverflow.com/questions/28812851/why-is-this-printing-none-in-the-output)
+
+## Unit Testing
+### References
+[Getting Started Unit Testing with Pytest](https://towardsdatascience.com/getting-started-unit-testing-with-pytest-9cba6d366d61)
 
 ## Extra Notes
 ### References
