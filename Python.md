@@ -68,6 +68,8 @@ Layout:
 
 [Replacements for Switch Statement in Python](https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python)
 
+[Check if a Given Key Already Exists in a Dictionary](https://stackoverflow.com/questions/1602934/check-if-a-given-key-already-exists-in-a-dictionary)
+
 ## I/O
 ### References
 [Your Guide to the Python print() Function](https://realpython.com/python-print/)
