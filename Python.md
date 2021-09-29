@@ -9,6 +9,26 @@ Layout:
 1. Extra Notes
 
 ## Syntax & Semantics
+### Boolean Logic
+Boolean logic for and, or, and not use the actual words instead of the commonly used &&, ||, and !
+```Python
+if True and True or not False:
+```
+### Main Method
+Much like Java, Python needs to call its main method.
+```Python
+def main():
+   print("Hello World!")
+
+if __name__ == "__main__":
+   main()
+```
+### Number Formatting
+In order to set a certain output of decimal places in a float, one must call a format function on a string that declares the number should be formatted.
+```Python
+print('{:.2f}'.format(3.45714))
+# -> 3.46
+```
 ### References
 [Negation in Python](https://stackoverflow.com/questions/6117733/negation-in-python)
 
@@ -27,6 +47,19 @@ Layout:
 [TypeError: method() takes 0 positional arguments but 1 was given](https://stackoverflow.com/questions/18884782/typeerror-worker-takes-0-positional-arguments-but-1-was-given)
 
 ## Data Structures
+### Lists
+For creating a new list empty list, it must be instantiated. The list can be populated at creation as well
+```Python
+empty_list = list()
+pop_list = [1,3,2,5]
+```
+## Adding to Lists
+To add to a list, you can use .append(), .insert(), or .extend(). Append adds an element to the end of the list, insert inserts an element into a certain index of the list, extend gives the ability to add an iterable to the end of the list
+```Python
+pop_list.append(3)
+pop_list.insert(1, 2)
+pop_list.extend([2,5,3])
+```
 ### References
 [Python Lists](https://www.w3schools.com/python/python_lists.asp)
 
@@ -60,6 +93,14 @@ Layout:
 
 [Python Count Items in Dict Value That is a List](https://stackoverflow.com/questions/16864941/python-count-items-in-dict-value-that-is-a-list)
 
+[Remove the First Character of a String](https://stackoverflow.com/questions/4945548/remove-the-first-character-of-a-string)
+
+[Split strings in Python (delimiter, line break, regex, etc.)](https://note.nkmk.me/en/python-split-rsplit-splitlines-re/)
+
+[Check if a Given Key Already Exists in a Dictionary](https://stackoverflow.com/questions/1602934/check-if-a-given-key-already-exists-in-a-dictionary)
+
+[Python List sort()](https://www.programiz.com/python-programming/methods/list/sort)
+
 ## Conditional Statements & Loops
 ### References
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
@@ -67,8 +108,6 @@ Layout:
 [Loops](https://www.learnpython.org/en/Loops)
 
 [Replacements for Switch Statement in Python](https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python)
-
-[Check if a Given Key Already Exists in a Dictionary](https://stackoverflow.com/questions/1602934/check-if-a-given-key-already-exists-in-a-dictionary)
 
 ## I/O
 ### References
@@ -79,6 +118,10 @@ Layout:
 [How Can I Read Inputs as Numbers?](https://stackoverflow.com/questions/20449427/how-can-i-read-inputs-as-numbers)
 
 [Why is This printing 'None' in the Output?](https://stackoverflow.com/questions/28812851/why-is-this-printing-none-in-the-output)
+
+[csv — CSV File Reading and Writing](https://docs.python.org/3/library/csv.html)
+
+[Python File Write](https://www.w3schools.com/python/python_file_write.asp)
 
 ## Unit Testing
 ### References
