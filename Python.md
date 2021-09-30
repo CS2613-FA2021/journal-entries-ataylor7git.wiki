@@ -1,18 +1,18 @@
 ## Introduction
 Layout:
-1. [Syntax & Semantics](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#syntax--semantics)
-   1. [Boolean Logic](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#boolean-logic)
-   1. [Main Method](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#main-method)
-   1. [Number Formatting](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#number-formatting)
-1. [Object Oriented Programming](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#object-oriented-programming)
-1. [Data Structures](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#data-structures)
-   1. [String]()
-   1. [List]()
-   1. [Dictionary]()
-1. [Conditional Statements & Loops](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#conditional-statements--loops)
-1. [I/O](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#io)
-1. [Unit Testing](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#unit-testing)
-1. [Extra Notes](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#extra-notes)
+1. [Syntax & Semantics](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#syntax--semantics)
+   1. [Boolean Logic](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#boolean-logic)
+   1. [Main Method](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#main-method)
+   1. [Number Formatting](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#number-formatting)
+1. [Object Oriented Programming](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Pythont#object-oriented-programming)
+1. [Data Structures](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#data-structures)
+   1. [String](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#strings)
+   1. [List](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#lists)
+   1. [Dictionary](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#dictionary)
+1. [Conditional Statements & Loops](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/#conditional-statements--loops)
+1. [I/O](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#io)
+1. [Unit Testing](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#unit-testing)
+1. [Extra Notes](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#extra-notes)
 
 ## Syntax & Semantics
 ### Boolean Logic
