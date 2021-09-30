@@ -15,12 +15,13 @@ Layout:
 1. [Extra Notes](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#extra-notes)
 
 ## Syntax & Semantics
-### Boolean Logic
+### _Boolean Logic_
 Boolean logic for and, or, and not use the actual words instead of the commonly used &&, ||, and !
 ```Python
 if True and True or not False:
 ```
-### Main Method
+---
+### _Main Method_
 Much like Java, Python needs to call its main method.
 ```Python
 def main():
@@ -29,12 +30,14 @@ def main():
 if __name__ == "__main__":
    main()
 ```
-### Number Formatting
+---
+### _Number Formatting_
 In order to set a certain output of decimal places in a float, one must call a format function on a string that declares the number should be formatted.
 ```Python
 print('{:.2f}'.format(3.45714))
 # -> 3.46
 ```
+---
 ### References
 [Negation in Python](https://stackoverflow.com/questions/6117733/negation-in-python)
 
@@ -79,7 +82,7 @@ string.replace('a', "ABC")
 print(string)
 #-> ABCbc
 ```
-
+---
 ### _Lists_
 For creating a new empty list, it must be instantiated. The list can be populated at creation as well.
 ```Python
@@ -124,7 +127,7 @@ if 3 in list:
    print("TRUE")
 #->TRUE
 ```
-
+---
 ### _Dictionary_
 For creating a new empty dictionary, it must be instantiated. The dictionary can be populated at creation as well. Dictionary elements don't have to be of the same types.
 ```Python
@@ -154,6 +157,7 @@ if "blue" in dict:
    print("TRUE")
 #->TRUE
 ```
+---
 ### References
 [Python Lists](https://www.w3schools.com/python/python_lists.asp)
 
