@@ -1,12 +1,18 @@
 ## Introduction
 Layout:
-1. Syntax & Semantics
-1. Object Oriented Programming
-1. Data Structures
-1. Conditional Statements & Loops
-1. I/O
-1. Unit Testing
-1. Extra Notes
+1. [Syntax & Semantics](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#syntax--semantics)
+   1. [Boolean Logic](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#boolean-logic)
+   1. [Main Method](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#main-method)
+   1. [Number Formatting](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#number-formatting)
+1. [Object Oriented Programming](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#object-oriented-programming)
+1. [Data Structures](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#data-structures)
+   1. [String]()
+   1. [List]()
+   1. [Dictionary]()
+1. [Conditional Statements & Loops](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#conditional-statements--loops)
+1. [I/O](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#io)
+1. [Unit Testing](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#unit-testing)
+1. [Extra Notes](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python/_edit#extra-notes)
 
 ## Syntax & Semantics
 ### Boolean Logic
@@ -47,18 +53,106 @@ print('{:.2f}'.format(3.45714))
 [TypeError: method() takes 0 positional arguments but 1 was given](https://stackoverflow.com/questions/18884782/typeerror-worker-takes-0-positional-arguments-but-1-was-given)
 
 ## Data Structures
-### Lists
-For creating a new list empty list, it must be instantiated. The list can be populated at creation as well
+
+### _Strings_
+#### Split a String
+In order to split a string, one must use the split() method. When not specifying a delimiter, the string will be split using whitespaces and new lines.
+```Python
+string.split()
+string.split(",")
+```
+
+#### f-strings
+Variables can be placed into strings by using f strings
+```Python
+x = 1
+y = 2
+print(f"{x} and {y}")
+#-> 1 and 2
+```
+
+#### Replacing Characters
+The .replace() method can be used to replace characters with a different string.
+```Python
+string = "abc"
+string.replace('a', "ABC")
+print(string)
+#-> ABCbc
+```
+
+### _Lists_
+For creating a new empty list, it must be instantiated. The list can be populated at creation as well.
 ```Python
 empty_list = list()
 pop_list = [1,3,2,5]
 ```
-## Adding to Lists
-To add to a list, you can use .append(), .insert(), or .extend(). Append adds an element to the end of the list, insert inserts an element into a certain index of the list, extend gives the ability to add an iterable to the end of the list
+#### Adding to Lists
+To add to a list, you can use .append(), .insert(), or .extend(). Append adds an element to the end of the list, insert inserts an element into a certain index of the list, extend gives the ability to add an iterable to the end of the list.
 ```Python
-pop_list.append(3)
-pop_list.insert(1, 2)
-pop_list.extend([2,5,3])
+list.append("hello")
+list.insert(1, "hello")
+list.extend(["red","yellow","blue"])
+```
+#### Removing From Lists
+There are two ways to remove an element from a list: removing a specific element and removing a specific index.
+```Python
+list.remove("hello")
+list.pop(3)
+```
+#### Accessing List Items
+Accessing list items is the same as accessing elements in an array in Java, except you can access a range as well as a specific element.
+```Python
+list[1]
+list[:4]
+list[2:]
+list[2:4]
+```
+
+#### Sorting Lists
+A list can be sorted by calling a method. The list can be sorted by specifying a function as the key. The list can also be sorted in reverse order.
+```Python
+list.sort()
+list.sort(key=len)
+list.sort(key=len, reverse=True)
+```
+
+#### Check if Element is in List
+Check if an element is in a list by using 'in'.
+```Python
+list = [1,2,3,4]
+if 3 in list:
+   print("TRUE")
+#->TRUE
+```
+
+### _Dictionary_
+For creating a new empty dictionary, it must be instantiated. The dictionary can be populated at creation as well. Dictionary elements don't have to be of the same types.
+```Python
+empty_dict = list()
+pop_dict = {"red":1, "blue": "water", "yellow": 1.29}
+```
+
+#### Adding a New Element to the Dictionary
+The .update() method will add a new element to the dictionary if it does not exist, or it will create a new element in the dictionary.
+```Python
+dict["orange"] = 34
+dict.update({"purple": "something"})
+```
+
+#### Remove Element in Dictionary
+Remove an element by using the .pop() method and passing in the key to be removed.
+```Python
+dict = {"red":1, "blue": "water", "yellow": 1.29}
+dict.pop("red")
+```
+
+#### Check if Element is in Dictionary
+Check if an element is in a dictionary by using 'in'.
+```Python
+dict = {"red":1, "blue": "water", "yellow": 1.29}
+if "blue" in dict:
+   print("TRUE")
+#->TRUE
 ```
 ### References
 [Python Lists](https://www.w3schools.com/python/python_lists.asp)
