@@ -40,11 +40,14 @@ print('{:.2f}'.format(3.45714))
 ```
 ---
 ### References
+<sub>
+
 [Negation in Python](https://stackoverflow.com/questions/6117733/negation-in-python)
 
 [Python Main Function & Method Example: Understand __main__](https://www.guru99.com/learn-python-main-function-with-examples-understand-main.html#:~:text=Python%20main%20function%20is%20a,it%20imported%20as%20a%20module.)
 
 [Python Number Formatting Examples](https://queirozf.com/entries/python-number-formatting-examples)
+</sub>
 
 ## Object Oriented Programming
 ### _Classes_
@@ -68,6 +71,8 @@ class test_class(big_class):
 ```
 ---
 ### References
+<sub>
+
 [Object Oriented Programming in Python 3](https://realpython.com/python3-object-oriented-programming/)
 
 [Supercharge Your Classes With Python super()](https://realpython.com/python-super/)
@@ -75,6 +80,7 @@ class test_class(big_class):
 [How to Inherit Class From Different File](https://stackoverflow.com/questions/40237354/how-to-inherit-class-from-different-file)
 
 [TypeError: method() takes 0 positional arguments but 1 was given](https://stackoverflow.com/questions/18884782/typeerror-worker-takes-0-positional-arguments-but-1-was-given)
+</sub>
 
 ## Data Structures
 
@@ -180,6 +186,8 @@ if "blue" in dict:
 ```
 ---
 ### References
+<sub>
+
 [Python Lists](https://www.w3schools.com/python/python_lists.asp)
 
 [Python - Add List Items](https://www.w3schools.com/python/python_lists_add.asp)
@@ -219,17 +227,43 @@ if "blue" in dict:
 [Check if a Given Key Already Exists in a Dictionary](https://stackoverflow.com/questions/1602934/check-if-a-given-key-already-exists-in-a-dictionary)
 
 [Python List sort()](https://www.programiz.com/python-programming/methods/list/sort)
+</sub>
 
 ## Conditional Statements & Loops
+### _If_
+If statements require a colon at the end of the conditional statement. Every line within the if statement must have whitespace proceeding it in order to clarify that they are within the if statement. The else if statement is denoted by "elif" in Python.
+```Python
+if x > 1:
+   return 4
+elif x < -1:
+   return 5
+else:
+   return 6
+```
+#### Switch statement
+The easiest replacement for a switch statement is just to use a series of if else's.
+```Python
+if x == 'A':
+   return 1
+elif x == 'B':
+   return 2
+else:
+   return 3
+```
 ### References
+<sub>
+
 [Python If... Else](https://www.w3schools.com/python/python_conditions.asp)
 
 [Loops](https://www.learnpython.org/en/Loops)
 
 [Replacements for Switch Statement in Python](https://stackoverflow.com/questions/60208/replacements-for-switch-statement-in-python)
+</sub>
 
 ## I/O
 ### References
+<sub>
+
 [Your Guide to the Python print() Function](https://realpython.com/python-print/)
 
 [Python User Input](https://www.w3schools.com/python/python_user_input.asp)
@@ -241,10 +275,14 @@ if "blue" in dict:
 [csv — CSV File Reading and Writing](https://docs.python.org/3/library/csv.html)
 
 [Python File Write](https://www.w3schools.com/python/python_file_write.asp)
+</sub>
 
 ## Unit Testing
 ### References
+<sub>
+
 [Getting Started Unit Testing with Pytest](https://towardsdatascience.com/getting-started-unit-testing-with-pytest-9cba6d366d61)
+</sub>
 
 ## Extra Notes
 Python uses a style guide that differs slightly from familiar languages such as Java or C. In Python, the generally accepted style guide names variables and functions by using lowercase and using underscores between words.
@@ -255,4 +293,7 @@ def function_name():
     variable_name = 0
 ```
 ### References
+<sub>
+
 [PEP 8 -- Style Guide for Python Code](https://www.python.org/dev/peps/pep-0008/)
+</sub>
