@@ -46,6 +46,26 @@ print('{:.2f}'.format(3.45714))
 [Python Number Formatting Examples](https://queirozf.com/entries/python-number-formatting-examples)
 
 ## Object Oriented Programming
+### Classes
+Define classes with a name and constructor (called __init__), can inherit from another class if need be. Classes can have methods and variables. When interacting with variables within the class, they must have a prefix of self. so as to say that they are the classes variables. For each method, the method must have a parameter of self which automatically gets passed in when calling these methods.
+```Python
+class test_class:
+    def __init__(self, name, title):
+        self.name = name
+        self.title = title
+
+    def get_name(self):
+        return self.name
+```
+#### Inheritance
+Classes can inherit from another class, doing this will inherit all methods and variables from the super class and will use these unless overridden in the new class. Using "super" can grab methods and variables from the super class.
+```Python
+class test_class(big_class):
+    def __init__(self, new_stuff):
+        super()
+        self.new_stuff = new_stuff
+```
+---
 ### References
 [Object Oriented Programming in Python 3](https://realpython.com/python3-object-oriented-programming/)
 
