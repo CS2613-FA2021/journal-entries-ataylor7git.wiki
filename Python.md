@@ -4,7 +4,8 @@ Layout:
    1. [Boolean Logic](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#boolean-logic)
    1. [Main Method](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#main-method)
    1. [Number Formatting](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#number-formatting)
-1. [Object Oriented Programming](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Pythont#object-oriented-programming)
+1. [Object Oriented Programming](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#object-oriented-programming)
+   1. [Classes](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#classes)
 1. [Data Structures](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#data-structures)
    1. [String](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#strings)
    1. [List](https://github.com/CS2613-FA2021/journal-entries-ataylor7git/wiki/Python#lists)
@@ -46,7 +47,7 @@ print('{:.2f}'.format(3.45714))
 [Python Number Formatting Examples](https://queirozf.com/entries/python-number-formatting-examples)
 
 ## Object Oriented Programming
-### Classes
+### _Classes_
 Define classes with a name and constructor (called __init__), can inherit from another class if need be. Classes can have methods and variables. When interacting with variables within the class, they must have a prefix of self. so as to say that they are the classes variables. For each method, the method must have a parameter of self which automatically gets passed in when calling these methods.
 ```Python
 class test_class:
