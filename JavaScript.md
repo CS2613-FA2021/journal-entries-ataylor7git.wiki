@@ -9,16 +9,24 @@ Layout:
 1. Extra Notes
 
 ## Syntax & Semantics
-### _Subtitle_
-A description
+### _Const_
+Declares that the variable will be constant and cannot be redeclared or reassigned. Can change the properties of a constant variable. general rule that you should always declare a variable constant if you know it will not need to be redeclared or reassigned.
 ```JavaScript
-CODE
+const x = 2;
+x = 3;       // Error: Redeclared
+x = x + 1;   // Error: Reassigned
+```
+```JavaScript
+const paper = {width:"8.5", height:"11", color:"white"};
+car.color = "red";     //Good: Changing property
+car.width = "10";      //Good: Changing property
+car = {width:"13", height:"15", color:"yellow"}; //Error: Redeclared
 ```
 ---
 ### References
 <sub>
 
-
+[JavaScript Const](https://www.w3schools.com/js/js_const.asp)
 </sub>
 
 ## Object Oriented Programming
@@ -74,6 +82,18 @@ let emptyArray = [];
 let popArray = ["John", "Dan", "Sarah"];
 ```
 ---
+### _Strings_
+Creating a String is similar to Java
+```JavaScript
+const str = "Hello World";
+```
+#### .split()
+In order to split a string into a separated array you need to use the .split() method, which is similar to Java. Passing a delimiter to the method will split the string based on that delimiter. Passing a an empty string as the delimiter will split the entire string into individual characters
+```JavaScript
+const str = "Hello World";
+sArray = str.split(" ");   //["Hello", "World"]
+sArray = str.split("");    //['H', 'e', 'l', 'l', 'o', 'W', 'o', 'r', 'l', 'd']
+```
 ### References
 <sub>
 
