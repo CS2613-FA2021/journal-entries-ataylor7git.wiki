@@ -23,6 +23,16 @@ car.width = "10";      //Good: Changing property
 car = {width:"13", height:"15", color:"yellow"}; //Error: Redeclared
 ```
 ---
+### _Number Formatting_
+In order to format numbers, you have to make a formatter object and can do a fair amount of customization.
+```JavaScript
+const formatter = new Intl.NumberFormat('en-US', {
+  style: 'currency',
+  currency: 'USD',
+});
+
+formatter.format(cost)
+```
 ### References
 <sub>
 
@@ -50,20 +60,22 @@ let john = new Human("John", 26);
 #### Inheritance Between Files
 In order to inherit from other classes, the class must be exported from the parent file and then imported to the child classes file.
 ```JavaScript
-export class Test
+class Test
 {
   constructor()
   {}
 }
+Module.export = Test;
 ```
-
 ```JavaScript
-import Test from "./Test.js"
-class TestChild extends Test
-{
-  constructor()
-  {}
-}
+const Test = require("./Test.js");
+
+const t = Test();
+```
+#### Super
+Using the super prefix will allow children to call their parent function very similar to how it works in Java and Python.
+```JavaScript
+const x = super.inheritedClass();
 ```
 ---
 ### References
@@ -72,6 +84,10 @@ class TestChild extends Test
 [JavaScript Classes](https://www.w3schools.com/js/js_classes.asp)
 
 [How Can I Inherit a JS Class From Another JS Class Which are Separate Files?](https://stackoverflow.com/questions/59325349/how-can-i-inherit-a-js-class-from-another-js-class-which-are-separate-files)
+
+[How to Instantiate a JavaScript Class in Another JS File?](https://stackoverflow.com/questions/12812757/how-to-instantiate-a-javascript-class-in-another-js-file)
+
+[How to Call a Parent Method From Child Class in JavaScript?](https://stackoverflow.com/questions/11854958/how-to-call-a-parent-method-from-child-class-in-javascript)
 </sub>
 
 ## Data Structures
@@ -81,6 +97,14 @@ To create a new array, use the []. You can populate the array or you can leave i
 let emptyArray = [];
 let popArray = ["John", "Dan", "Sarah"];
 ```
+#### Removing Items
+Removing items requires the use of .splice() method. It's an interesting way to do it since .splice() can also add elements into the array. For removing, the first parameter is the starting index and the second index is the amount of elements to remove. If you add more parameters of elements you want to add and make the elements you want to remove to 0, you can add elements.
+```JavaScript
+const array = ['a', 'b','c'];
+array.splice(1,1);           //['a', 'c']
+array.splice(2,0,'d','e');   //['a', 'c', 'd', 'e']
+array.splice(2,1,'f','g');   //['a', 'f', 'g', 'd', 'e']
+```
 ---
 ### _Strings_
 Creating a String is similar to Java
@@ -88,16 +112,31 @@ Creating a String is similar to Java
 const str = "Hello World";
 ```
 #### .split()
-In order to split a string into a separated array you need to use the .split() method, which is similar to Java. Passing a delimiter to the method will split the string based on that delimiter. Passing a an empty string as the delimiter will split the entire string into individual characters
+In order to split a string into a separated array you need to use the .split() method, which is similar to Java. Passing a delimiter to the method will split the string based on that delimiter. Passing a an empty string as the delimiter will split the entire string into individual characters.
 ```JavaScript
 const str = "Hello World";
 sArray = str.split(" ");   //["Hello", "World"]
 sArray = str.split("");    //['H', 'e', 'l', 'l', 'o', 'W', 'o', 'r', 'l', 'd']
 ```
+#### Casting
+In order to cast a String to a float, int, etc. you must call a parse function specific to that type. This differs from Java and Python since those both just need to put the type before the variable you want to cast.
+```JavaScript
+const xFloat = parseFloat(x);
+const yInt = parseInt(y);
+```
+---
 ### References
 <sub>
 
 [JavaScript Arrays](https://www.w3schools.com/js/js_arrays.asp)
+
+[For-Each Over an Array in JavaScript](https://stackoverflow.com/questions/9329446/for-each-over-an-array-in-javascript)
+
+[How Can I Remove a Specific Item From an Array?](https://stackoverflow.com/questions/5767325/how-can-i-remove-a-specific-item-from-an-array)
+
+[JavaScript String split()](https://www.w3schools.com/jsref/jsref_split.asp)
+
+[JavaScript parseFloat() Function](https://www.w3schools.com/jsref/jsref_parsefloat.asp#:~:text=The%20parseFloat()%20function%20parses,number%2C%20not%20as%20a%20string.)
 </sub>
 
 
