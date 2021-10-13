@@ -23,6 +23,9 @@ car.width = "10";      //Good: Changing property
 car = {width:"13", height:"15", color:"yellow"}; //Error: Redeclared
 ```
 ---
+### _Main_
+Much like Python, JavaScript is a script language. This means that There does not need to be a main method in the code. Running a file, will just run through the file from the start to the bottom. This differs from Java since Java is not a scripting language and does require a main method to say what to run.
+---
 ### _Number Formatting_
 In order to format numbers, you have to make a formatter object and can do a fair amount of customization.
 ```JavaScript
@@ -33,10 +36,15 @@ const formatter = new Intl.NumberFormat('en-US', {
 
 formatter.format(cost)
 ```
+---
 ### References
 <sub>
 
 [JavaScript Const](https://www.w3schools.com/js/js_const.asp)
+
+[Why JavaScript Doesn't Need a Main Method](https://stackoverflow.com/questions/9015836/why-doesnt-javascript-need-a-main-function)
+
+[How To Format Numbers as Currency Strings](https://stackoverflow.com/questions/149055/how-to-format-numbers-as-currency-strings)
 </sub>
 
 ## Object Oriented Programming
@@ -100,10 +108,16 @@ let popArray = ["John", "Dan", "Sarah"];
 #### Removing Items
 Removing items requires the use of .splice() method. It's an interesting way to do it since .splice() can also add elements into the array. For removing, the first parameter is the starting index and the second index is the amount of elements to remove. If you add more parameters of elements you want to add and make the elements you want to remove to 0, you can add elements.
 ```JavaScript
-const array = ['a', 'b','c'];
+const array = ['a', 'b', 'c'];
 array.splice(1,1);           //['a', 'c']
 array.splice(2,0,'d','e');   //['a', 'c', 'd', 'e']
 array.splice(2,1,'f','g');   //['a', 'f', 'g', 'd', 'e']
+```
+#### ForEach
+Unlike Java and Python, JavaScript requires a call to the Array prototype in order to do a foreach loop.
+```JavaScript
+const array = ['a', 'b', 'c'];
+array.forEach( element => console.log(element));
 ```
 ---
 ### _Strings_
@@ -137,6 +151,8 @@ const yInt = parseInt(y);
 [JavaScript String split()](https://www.w3schools.com/jsref/jsref_split.asp)
 
 [JavaScript parseFloat() Function](https://www.w3schools.com/jsref/jsref_parsefloat.asp#:~:text=The%20parseFloat()%20function%20parses,number%2C%20not%20as%20a%20string.)
+
+[Array.prototype.forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
 </sub>
 
 
