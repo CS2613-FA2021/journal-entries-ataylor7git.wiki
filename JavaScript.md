@@ -4,8 +4,7 @@ Layout:
 1. Object Oriented Programming
 1. Data Structures
 1. Conditional Statements & Loops
-1. I/O
-1. Unit Testing
+1. Asynchronicity
 1. Extra Notes
 
 ## Syntax & Semantics
@@ -25,6 +24,8 @@ car = {width:"13", height:"15", color:"yellow"}; //Error: Redeclared
 ---
 ### _Main_
 Much like Python, JavaScript is a script language. This means that There does not need to be a main method in the code. Running a file, will just run through the file from the start to the bottom. This differs from Java since Java is not a scripting language and does require a main method to say what to run.
+```JavaScript
+```
 ---
 ### _Number Formatting_
 In order to format numbers, you have to make a formatter object and can do a fair amount of customization.
@@ -178,6 +179,32 @@ switch(expression) {
 [JavaScript Switch Statement](https://www.w3schools.com/js/js_switch.asp)
 </sub>
 
+## Asynchronicity
+### _Async methods_
+Declaring a method to be async will allow it to be called asynchronously. This does not create another thread and it still works on the original single thread it was called on. Awaiting a Promise will wait for all promises to be done and then anything in a subsequent .then will run once all promises finish.
+```JavaScript
+async function calcSumAsync(matrixIn){
+	let sums = 0;
+	await Promise.all(matrixIn.map(async (row) => {
+		let sum = 0;
+		row.forEach(col => 
+			sum += col
+		)
+		sums += sum;
+		
+	  })).then(console.log(sums));
+
+}
+```
+---
+### References
+<sub>
+
+[Using async/await With a forEach Loop](https://stackoverflow.com/questions/37576685/using-async-await-with-a-foreach-loop)
+
+[Why is my Asynchronous Function Returning Promise { <pending> } Instead of a Value?](https://stackoverflow.com/questions/38884522/why-is-my-asynchronous-function-returning-promise-pending-instead-of-a-val)
+</sub>
+
 ## Extra Notes
 ### _Style Guide_
 Variable and method names should all be camelCase. Suggested to use 2 spaces as the code indentation.
@@ -189,8 +216,21 @@ function getWorld()
 }
 ```
 ---
+### _Time_
+There are multiple ways to get the time in JavaScript but the easiest is to call console.time(). console.time() takes an input of some string and will need to have console.timeEnd() with the same parameter in order to stop timing. Automatically outputs a time with a name of parameter.
+```JavaScript
+let start = console.time('someMethod');
+    
+someMethod(input);
+    
+let end = console.timeEnd('someMethod');
+// => someMethod: 4.352ms
+```
+---
 ### References
 <sub>
 
 [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp)
+
+[How to Measure Time Taken By a Function to Execute](https://stackoverflow.com/questions/313893/how-to-measure-time-taken-by-a-function-to-execute)
 </sub>
