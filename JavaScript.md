@@ -154,6 +154,8 @@ const yInt = parseInt(y);
 [JavaScript parseFloat() Function](https://www.w3schools.com/jsref/jsref_parsefloat.asp#:~:text=The%20parseFloat()%20function%20parses,number%2C%20not%20as%20a%20string.)
 
 [Array.prototype.forEach()](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/forEach)
+
+[JavaScript String substring()](https://www.w3schools.com/jsref/jsref_substring.asp)
 </sub>
 
 
@@ -233,4 +235,6 @@ let end = console.timeEnd('someMethod');
 [JavaScript Style Guide](https://www.w3schools.com/js/js_conventions.asp)
 
 [How to Measure Time Taken By a Function to Execute](https://stackoverflow.com/questions/313893/how-to-measure-time-taken-by-a-function-to-execute)
+
+[XMLHttpRequest Module Not Defined/Found](https://stackoverflow.com/questions/32604460/xmlhttprequest-module-not-defined-found)
 </sub>
