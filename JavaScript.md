@@ -229,6 +229,14 @@ let end = console.timeEnd('someMethod');
 // => someMethod: 4.352ms
 ```
 ---
+### _Unit Testing_
+Very similar to how Python unit testing works
+```JavaScript
+test("Does a thing", () => {
+    expect(method(input)).toBe(expectedResult);
+});
+```
+---
 ### References
 <sub>
 
@@ -237,4 +245,6 @@ let end = console.timeEnd('someMethod');
 [How to Measure Time Taken By a Function to Execute](https://stackoverflow.com/questions/313893/how-to-measure-time-taken-by-a-function-to-execute)
 
 [XMLHttpRequest Module Not Defined/Found](https://stackoverflow.com/questions/32604460/xmlhttprequest-module-not-defined-found)
+
+[How to Start Unit Testing Your JavaScript Code](https://www.freecodecamp.org/news/how-to-start-unit-testing-javascript/)
 </sub>
