@@ -285,12 +285,26 @@ function multiply(a, b)
 ### _Interpreted Language_
 <p>
 JavaScript is an interpreted language like Python, meaning that it is interpreted at runtime within your browser unlike Java that has to be compiled beforehand in order to run the program.
+</p>
 
+---
+### _Weakly Typed_
+JavaScript is a weakly typed programming language, meaning that the programmer does not have to define what type a variable will be. The language figures out what type the variable will be at runtime.
+```JavaScript
+var x = 0;
+let y = 0;
+const z = 0;
+
+int a = 0; //ERROR
+
+```
 ---
 ### References
 <sub>
 
 [Is Javascript Compiled or an Interpreted Language?](https://stackoverflow.com/questions/9623813/is-javascript-compiled-or-an-interpreted-language)
+
+[A Weakly Typed Language Means That JavaScript Is Smart](https://www.oreilly.com/library/view/javascript-design/0735711674/0735711674_ch02lev1sec3.html)
 </sub>
 
 ## Extra Notes
