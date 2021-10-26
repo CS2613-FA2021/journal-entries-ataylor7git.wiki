@@ -5,9 +5,36 @@ Layout:
 1. Data Structures
 1. Conditional Statements & Loops
 1. Asynchronicity
+1. Paradigms
+1. Under The Hood
 1. Extra Notes
 
 ## Syntax & Semantics
+**Similarities to Python:**
+* Don't have to declare variable type
+* Interpreted language
+* Dynamically typed
+* Can do Object-Oriented programming
+
+**Similarities to Java:**
+* Blocks of code separated by { curly braces }
+* Comments declared in identical fashion
+```JavaScript
+//Single line comment
+
+/*
+Multi
+line
+comment
+*/
+```
+* All statements must end with a semi colon
+```JavaScript
+var x = 0;
+console.log("Output");
+```
+* Can do Object-Oriented programming
+---
 ### _Const_
 Declares that the variable will be constant and cannot be redeclared or reassigned. Can change the properties of a constant variable. general rule that you should always declare a variable constant if you know it will not need to be redeclared or reassigned.
 ```JavaScript
@@ -205,6 +232,65 @@ async function calcSumAsync(matrixIn){
 [Using async/await With a forEach Loop](https://stackoverflow.com/questions/37576685/using-async-await-with-a-foreach-loop)
 
 [Why is my Asynchronous Function Returning Promise { <pending> } Instead of a Value?](https://stackoverflow.com/questions/38884522/why-is-my-asynchronous-function-returning-promise-pending-instead-of-a-val)
+</sub>
+
+## Paradigms
+### _Object-Oriented Programming_
+JavaScript supports object oriented programming. Defining classes/Objects are very similar to how one would do it in Java and Python (More similar to Java) with defining a name and at least defining a constructor so that the object can be made.
+```JavaScript
+//JavaScript
+class Test
+{
+    constructor(nameIn)
+    {
+        this.name = nameIn;
+    }
+}
+```
+```Java
+//Java
+public class Test
+{
+    private String name;
+    public Test(String nameIn)
+    {
+        name = nameIn;
+    }
+}
+```
+```Python
+//Python
+class Test:
+    def __init__(self, name):
+        self.name = name
+```
+---
+### _Functional Programming_
+JavaScript also supports Functional Programming which is possible in Python but not in Java. this uses functions instead of Objects to get the job done. 
+```JavaScript
+//Example
+function multiply(a, b)
+{
+   return a * b;
+}
+```
+---
+### References
+<sub>
+
+[Paradigms In JavaScript](https://dev.to/alamin__yusuf/paradigms-in-javascript-1m31#:~:text=Javascript%20is%20a%20multi%2Dparadigm,%2C%20procedural%2C%20and%20prototypal%20programming.)
+</sub>
+
+## Under The Hood
+### _Interpreted Language_
+<p>
+JavaScript is an interpreted language like Python, meaning that it is interpreted at runtime within your browser unlike Java that has to be compiled beforehand in order to run the program.
+
+---
+### References
+<sub>
+
+[Is Javascript Compiled or an Interpreted Language?](https://stackoverflow.com/questions/9623813/is-javascript-compiled-or-an-interpreted-language)
 </sub>
 
 ## Extra Notes
