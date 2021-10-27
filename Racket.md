@@ -17,7 +17,7 @@ Layout:
 
 </sub>
 
-## Funcitons
+## Functions
 ```Racket
 
 ```
@@ -26,6 +26,14 @@ Layout:
 <sub>
 
 [Scheme/Racket filter/map multiple arguments](https://stackoverflow.com/questions/32728131/scheme-racket-filter-map-multiple-arguments)
+
+[remove*](https://docs.racket-lang.org/reference/pairs.html)
+
+[Racket Intersect Two Lists](https://stackoverflow.com/questions/28550377/racket-intersect-two-lists/28750451)
+
+[apply](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._apply%29%29)
+
+[sort](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29)
 </sub>
 
 ## Conditional Statements, Loops, & Recursion
