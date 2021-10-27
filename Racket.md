@@ -1,7 +1,7 @@
 ## Introduction
 Layout:
 1. Syntax & Semantics
-1. Data Structures
+1. Functions
 1. Conditional Statements, Loops, & Recursion
 1. Paradigms
 1. Under The Hood
@@ -15,6 +15,17 @@ Layout:
 ### References
 <sub>
 
+</sub>
+
+## Funcitons
+```Racket
+
+```
+---
+### References
+<sub>
+
+[Scheme/Racket filter/map multiple arguments](https://stackoverflow.com/questions/32728131/scheme-racket-filter-map-multiple-arguments)
 </sub>
 
 ## Conditional Statements, Loops, & Recursion
