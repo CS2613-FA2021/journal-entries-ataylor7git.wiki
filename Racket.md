@@ -14,6 +14,7 @@ Layout:
 ---
 ### References
 <sub>
+[Modules](https://docs.racket-lang.org/guide/module-require.html)
 
 </sub>
 
