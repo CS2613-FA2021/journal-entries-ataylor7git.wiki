@@ -34,6 +34,10 @@ Layout:
 [apply](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._apply%29%29)
 
 [sort](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29)
+
+[filled-rectangle](https://docs.racket-lang.org/pict/Basic_Pict_Constructors.html#%28def._%28%28lib._pict%2Fmain..rkt%29._filled-rectangle%29%29)
+
+[exact-floor](https://stackoverflow.com/questions/35381053/how-to-convert-real-to-exact-integer-in-racket)
 </sub>
 
 ## Conditional Statements, Loops, & Recursion
