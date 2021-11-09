@@ -8,8 +8,39 @@ Layout:
 1. Extra Notes
 
 ## Syntax & Semantics
+The syntax of racket is quite dissimilar to any of the other programming languages we have seen in this class. Unlike the other languages, Racket is based completely around the use of parentheses, (). For defining functions and variables, you have to use the keyword "define".
 ```Racket
+;Define a variable x with a value of 0
+(define x 0)
 
+;Define a function called multiply-by-2 with an input of x
+(define multiply-by-2 x
+   (* x 2)
+ )
+```
+In order to perform arithmetic, you have to essentially call a function with two parameters.
+```Racket
+;1 + 1
+(+ 1 1)
+
+;2 - 1
+(- 2 1)
+
+;3 * 4
+(* 3 4)
+
+;4 / 2
+(/ 4 2)
+```
+For comments, you can use a semicolon in order to do a single line comment or #| and |# to make a block comment.
+```Racket
+;Single line comment
+
+#|
+Multi
+Line
+Comment
+|#
 ```
 ---
 ### References
@@ -48,10 +79,14 @@ Layout:
 Racket is very reliant on functional programming, consisting of a collection of functions in order to perform tasks. Recursion is a very important part in functional programming because it avoids the mutation of values. Racket focuses a lot on recursion since it is mainly functional programming.
 
 Racket also includes some object oriented programming. OOP is available but is used much less frequently. 
-```Racket
 
+Racket is described as a language oriented programming language. LOP is about using different languages to complete different tasks. Some base Racket languages available are the base "racket" and "slideshow" for more graphics within the Racket shell.
+```Racket
+#lang racket
 ```
-Racket is described as a language oriented programming language. LOP is about using different languages to complete different tasks. Some base Racket languages available are 
+```Racket
+#lang slideshow
+```
 ---
 ### References
 <sub>
