@@ -14,6 +14,7 @@ Layout:
 ---
 ### References
 <sub>
+
 [Modules](https://docs.racket-lang.org/guide/module-require.html)
 
 </sub>
@@ -39,11 +40,59 @@ Layout:
 [filled-rectangle](https://docs.racket-lang.org/pict/Basic_Pict_Constructors.html#%28def._%28%28lib._pict%2Fmain..rkt%29._filled-rectangle%29%29)
 
 [exact-floor](https://stackoverflow.com/questions/35381053/how-to-convert-real-to-exact-integer-in-racket)
+
+[XML](https://docs.racket-lang.org/xml/index.html)
 </sub>
 
-## Conditional Statements, Loops, & Recursion
+## Paradigms
+Racket is very reliant on functional programming, consisting of a collection of functions in order to perform tasks. Recursion is a very important part in functional programming because it avoids the mutation of values. Racket focuses a lot on recursion since it is mainly functional programming.
+
+Racket also includes some object oriented programming. OOP is available but is used much less frequently. 
 ```Racket
 
+```
+Racket is described as a language oriented programming language. LOP is about using different languages to complete different tasks. Some base Racket languages available are 
+---
+### References
+<sub>
+
+[Recursion](https://beautifulracket.com/explainer/recursion.html#:~:text=Recursion%20is%20a%20favored%20technique,variable%20product%20on%20each%20pass.)
+
+[What is Language-Oriented Programming?](https://searchsoftwarequality.techtarget.com/definition/language-oriented-programming-LOP)
+
+</sub>
+
+## Data Structures & Libraries
+In racket, the list is essentially equivalent to the average dynamic array in most languages. 
+```Racket
+(define tList '( 1 2 3))
+tList
+;'(1 2 3)
+```
+Filtering a list will return a list with all the elements that return true to a function.
+```Racket
+(define (is-divisible-by-3 x)
+  (cond [(= (remainder x 3) 0) #t]
+      [else #f])
+  )
+
+(filter is-divisible-by-3 '(1 2 3 4 5 6))
+;'(3 6)
+```
+Mapping a list will return a list with all the elements after they have gone through a calculation of a certain function.
+```Racket
+(define (multiply-by-3-add-1 x)
+  (define a (* x 3))
+  (+ 1 a)
+  )
+
+(map multiply-by-3-add-1 '(1 2 3 4 5 6))
+;'(3 5 7 9 11 13)
+```
+Libraries included with Racket include xml. This helps parse XML files so that you can get information from them.
+```Racket
+(require xml)
+(require xml/path)
 ```
 ---
 ### References
@@ -52,4 +101,35 @@ Layout:
 [How to Append a Procedure Argument to Your List - Racket](https://stackoverflow.com/questions/60731885/how-to-append-a-procedure-argument-to-your-list-racket)
 
 [Lists, Iteration, and Recursion](https://docs.racket-lang.org/guide/Lists__Iteration__and_Recursion.html)
+
+[Strings](https://docs.racket-lang.org/reference/strings.html)
+
+[Turn String Into Number](https://stackoverflow.com/questions/8956789/turn-string-into-number-in-racket)
+
+</sub>
+
+## Under The Hood
+Racket is a multi-paradigm programming language based upon Scheme and Lisp.
+```Racket
+
+```
+---
+### References
+<sub>
+
+[Racket (Programming Language)](https://en.wikipedia.org/wiki/Racket_(programming_language))
+
+[Racket](https://racket-lang.org/)
+
+</sub>
+
+## Extra Notes
+```Racket
+
+```
+---
+### References
+<sub>
+
+
 </sub>
