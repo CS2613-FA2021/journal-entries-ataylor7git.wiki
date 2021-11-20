@@ -87,6 +87,15 @@ Racket is described as a language oriented programming language. LOP is about us
 ```Racket
 #lang slideshow
 ```
+Racket also supports other paradigms such as:
+* Concurrent
+* Constraints
+* Logic
+* Distributed
+* Metaprogramming
+* Imperative
+* Reflection
+* Dataflow
 ---
 ### References
 <sub>
