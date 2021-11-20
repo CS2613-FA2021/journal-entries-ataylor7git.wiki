@@ -1,11 +1,10 @@
 ## Introduction
 Layout:
 1. Syntax & Semantics
-1. Functions
-1. Conditional Statements, Loops, & Recursion
 1. Paradigms
+1. Data Structures and Libraries
 1. Under The Hood
-1. Extra Notes
+1. Extra References
 
 ## Syntax & Semantics
 The syntax of racket is quite dissimilar to any of the other programming languages we have seen in this class. Unlike the other languages, Racket is based completely around the use of parentheses, (). For defining functions and variables, you have to use the keyword "define".
@@ -42,6 +41,7 @@ Line
 Comment
 |#
 ```
+Racket is the most dissimilar of all the languages we have seen so far. There is essentially nothing in common for the syntax between Racket and Java, Python, or JavaScript.
 ---
 ### References
 <sub>
@@ -50,37 +50,12 @@ Comment
 
 </sub>
 
-## Functions
-```Racket
-
-```
----
-### References
-<sub>
-
-[Scheme/Racket filter/map multiple arguments](https://stackoverflow.com/questions/32728131/scheme-racket-filter-map-multiple-arguments)
-
-[remove*](https://docs.racket-lang.org/reference/pairs.html)
-
-[Racket Intersect Two Lists](https://stackoverflow.com/questions/28550377/racket-intersect-two-lists/28750451)
-
-[apply](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._apply%29%29)
-
-[sort](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29)
-
-[filled-rectangle](https://docs.racket-lang.org/pict/Basic_Pict_Constructors.html#%28def._%28%28lib._pict%2Fmain..rkt%29._filled-rectangle%29%29)
-
-[exact-floor](https://stackoverflow.com/questions/35381053/how-to-convert-real-to-exact-integer-in-racket)
-
-[XML](https://docs.racket-lang.org/xml/index.html)
-</sub>
-
 ## Paradigms
 Racket is very reliant on functional programming, consisting of a collection of functions in order to perform tasks. Recursion is a very important part in functional programming because it avoids the mutation of values. Racket focuses a lot on recursion since it is mainly functional programming.
 
 Racket also includes some object oriented programming. OOP is available but is used much less frequently. 
 
-Racket is described as a language oriented programming language. LOP is about using different languages to complete different tasks. Some base Racket languages available are the base "racket" and "slideshow" for more graphics within the Racket shell.
+Racket is described as a language oriented programming language. LOP is about using different language in order to achieve different functions. Some base racket languages are "racket" and "slideshow". There are also languages to help with GUIs such as "racket/gui".
 ```Racket
 #lang racket
 ```
@@ -96,6 +71,13 @@ Racket also supports other paradigms such as:
 * Imperative
 * Reflection
 * Dataflow
+
+| Language    | Functional  |Concurrent  |Object Oriented  |Imperative  |Reflection  |Metaprogramming  |Generic     |
+| ----------- | ----------- |----------- |-----------      |----------- |----------- |-----------      |----------- |
+| Racket      | Yes         |Yes         |Yes              |Yes         |Yes         |Yes              |No          |
+| JavaScript  | Yes         |No          |Yes              |Yes         |Yes         |No               |No          |
+| Python      | No          |No          |Yes              |Yes         |Yes         |Yes              |Yes         |
+| Java        | Yes         |Yes         |Yes              |Yes         |Yes         |No               |Yes         |
 ---
 ### References
 <sub>
@@ -153,10 +135,12 @@ Libraries included with Racket include xml. This helps parse XML files so that y
 </sub>
 
 ## Under The Hood
-Racket is a multi-paradigm programming language based upon Scheme and Lisp.
-```Racket
+<p>
 
-```
+Racket is a multi-paradigm programming language based upon Scheme and Lisp.
+</p>
+
+
 ---
 ### References
 <sub>
@@ -167,13 +151,24 @@ Racket is a multi-paradigm programming language based upon Scheme and Lisp.
 
 </sub>
 
-## Extra Notes
-```Racket
+## Extra References
 
-```
----
-### References
 <sub>
 
+[Scheme/Racket filter/map multiple arguments](https://stackoverflow.com/questions/32728131/scheme-racket-filter-map-multiple-arguments)
+
+[remove*](https://docs.racket-lang.org/reference/pairs.html)
+
+[Racket Intersect Two Lists](https://stackoverflow.com/questions/28550377/racket-intersect-two-lists/28750451)
+
+[apply](https://docs.racket-lang.org/reference/procedures.html#%28def._%28%28lib._racket%2Fprivate%2Fbase..rkt%29._apply%29%29)
+
+[sort](https://docs.racket-lang.org/reference/pairs.html#%28def._%28%28lib._racket%2Fprivate%2Flist..rkt%29._sort%29%29)
+
+[filled-rectangle](https://docs.racket-lang.org/pict/Basic_Pict_Constructors.html#%28def._%28%28lib._pict%2Fmain..rkt%29._filled-rectangle%29%29)
+
+[exact-floor](https://stackoverflow.com/questions/35381053/how-to-convert-real-to-exact-integer-in-racket)
+
+[XML](https://docs.racket-lang.org/xml/index.html)
 
 </sub>
