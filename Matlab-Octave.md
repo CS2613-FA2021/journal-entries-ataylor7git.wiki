@@ -1,1 +1,84 @@
-# Matlab/Octave
+## Introduction
+Layout:
+1. Syntax & Semantics
+1. Paradigms
+1. Data Structures and Libraries
+1. Under The Hood
+1. Extra References
+
+## Syntax & Semantics
+
+---
+### References
+<sub>
+
+
+</sub>
+
+## Paradigms
+
+MATLAB also supports other paradigms such as:
+* Generic
+* Metaprogramming
+* Object Oriented
+* Reflection
+* Dataflow
+* Visual
+
+| Language    | Functional  |Concurrent  |Object Oriented  |Imperative  |Reflection  |Metaprogramming  |Dataflow     |Generic     |Visual     |
+| ----------- | ----------- |----------- |-----------      |----------- |----------- |-----------      |-----------  |----------- |-----------|
+| MATLAB      | No          |No          |Yes              |No          |Yes         |Yes              |Yes          |Yes         |Yes        |
+| Racket      | Yes         |Yes         |Yes              |Yes         |Yes         |Yes              |Yes          |No          |No         |
+| JavaScript  | Yes         |No          |Yes              |Yes         |Yes         |No               |No           |No          |No         |
+| Python      | No          |No          |Yes              |Yes         |Yes         |Yes              |No           |Yes         |No         |
+| Java        | Yes         |Yes         |Yes              |Yes         |Yes         |No               |No           |Yes         |No         |
+---
+### References
+<sub>
+
+[Comparison of multi-paradigm programming languages](https://en.wikipedia.org/wiki/Comparison_of_multi-paradigm_programming_languages)
+
+</sub>
+
+## Data Structures & Libraries
+```Matlab
+
+```
+---
+### References
+<sub>
+
+[How To Import csv File in MATLAB](https://www.mathworks.com/matlabcentral/answers/72545-how-to-import-csv-file-in-matlab)
+
+[Access Data in Tables](https://www.mathworks.com/help/matlab/matlab_prog/access-data-in-a-table.html)
+
+[Length of Largest Array Dimension](https://www.mathworks.com/help/matlab/ref/length.html#:~:text=L%20%3D%20length(%20X%20)%20returns,an%20empty%20array%20is%20zero.)
+
+[height](https://www.mathworks.com/help/matlab/ref/height.html)
+
+[Add Single Element to Array](https://www.mathworks.com/matlabcentral/answers/283821-add-single-element-to-array-or-vector)
+
+[Preallocation](https://www.mathworks.com/help/matlab/matlab_prog/preallocating-arrays.html)
+
+[strcmp](https://www.mathworks.com/help/matlab/ref/strcmp.html)
+
+[scatter](https://www.mathworks.com/help/matlab/ref/scatter.html)
+
+</sub>
+
+## Under The Hood
+
+---
+### References
+<sub>
+
+
+</sub>
+
+## Extra Notes
+---
+### References
+<sub>
+
+
+</sub>
