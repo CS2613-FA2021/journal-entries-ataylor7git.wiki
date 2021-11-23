@@ -64,6 +64,14 @@ MATLAB also supports other paradigms such as:
 
 [scatter](https://www.mathworks.com/help/matlab/ref/scatter.html)
 
+[Curve Fitting MATLAB](https://www.educba.com/curve-fitting-matlab/)
+
+[2-D Line Plot](https://www.mathworks.com/help/matlab/ref/plot.html?searchHighlight=plot&s_tid=srchtitle_plot_1#btzitot_sep_mw_3a76f056-2882-44d7-8e73-c695c0c54ca8)
+
+[Set union of Two Arrays](https://www.mathworks.com/help/matlab/ref/double.union.html)
+
+[Figure](https://www.mathworks.com/help/matlab/ref/figure.html)
+
 </sub>
 
 ## Under The Hood
