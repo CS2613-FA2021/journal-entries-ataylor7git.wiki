@@ -72,6 +72,16 @@ MATLAB also supports other paradigms such as:
 
 [Figure](https://www.mathworks.com/help/matlab/ref/figure.html)
 
+[Elegant Way to Extract Part of a Structure as an Array](https://www.mathworks.com/matlabcentral/answers/7155-elegant-way-to-extract-part-of-a-structure-as-an-array)
+
+[hold](https://www.mathworks.com/help/matlab/ref/hold.html)
+
+[Add Title and Axis Labels to Chart](https://www.mathworks.com/help/matlab/creating_plots/add-title-axis-labels-and-legend-to-graph.html)
+
+[Get Y values from Curve Fitting Tool](https://www.mathworks.com/matlabcentral/answers/34561-get-y-values-from-curve-fitting-tool)
+
+[string](https://www.mathworks.com/help/matlab/ref/string.html)
+
 </sub>
 
 ## Under The Hood
