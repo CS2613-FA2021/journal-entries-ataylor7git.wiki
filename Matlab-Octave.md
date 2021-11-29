@@ -80,7 +80,19 @@ MATLAB also supports other paradigms such as:
 
 [Get Y values from Curve Fitting Tool](https://www.mathworks.com/matlabcentral/answers/34561-get-y-values-from-curve-fitting-tool)
 
+[Polynomial Curve Fitting](https://www.mathworks.com/help/curvefit/polynomial-curve-fitting.html)
+
+[Convert Strings to Double](https://www.mathworks.com/help/matlab/ref/str2double.html#:~:text=X%20%3D%20str2double(%20str%20)%20converts,X%20is%20a%20numeric%20scalar.)
+
+[split](https://www.mathworks.com/help/matlab/ref/split.html)
+
 [string](https://www.mathworks.com/help/matlab/ref/string.html)
+
+[feof](https://www.mathworks.com/help/matlab/ref/feof.html)
+
+[fscanf](https://www.mathworks.com/help/matlab/ref/fscanf.html#:~:text=Use%20fopen%20to%20open%20the,by%20calling%20fclose(fileID)%20.&text=A%20%3D%20fscanf(%20fileID%20%2C%20formatSpec%20%2C%20sizeA%20)%20reads%20file,after%20the%20last%20value%20read.)
+
+[Delete Element From Vector](https://www.mathworks.com/matlabcentral/answers/48938-delete-element-from-vector)
 
 </sub>
 
