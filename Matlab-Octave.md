@@ -94,6 +94,12 @@ MATLAB also supports other paradigms such as:
 
 [Delete Element From Vector](https://www.mathworks.com/matlabcentral/answers/48938-delete-element-from-vector)
 
+[rand](https://www.mathworks.com/help/matlab/ref/rand.html)
+
+[Convert double to int](https://www.mathworks.com/matlabcentral/answers/230683-how-can-i-convert-a-variable-whose-value-is-double-to-integer-or-to-float)
+
+[Find n Minimum Values in an Array?](https://www.mathworks.com/matlabcentral/answers/203652-find-n-minimum-values-in-an-array)
+
 </sub>
 
 ## Under The Hood
