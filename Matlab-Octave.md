@@ -7,7 +7,24 @@ Layout:
 1. Extra References
 
 ## Syntax & Semantics
+Unlike all of the other languages we have seen, MATLAB, uses % as the comment character.
+```Matlab
+%This line is a comment
+```
+Unlike Racket, and JavaScript, MATLAB does not use curly braces {} to denote a block of code for conditional statements or loops. MATLAB does not use any sort of bracket or brace to denote blocks sort of like Python, but unlike Python, MATLAB does not use tabs or whitespace to denote them either. MATLAB uses the word 'end' at the end of the conditional or loop block.
+```Matlab
+for i = 1:5
+    %do something
+end
 
+if(x < 4)
+    %do something
+end
+```
+Like Python, MATLAB does not need a semicolon (;) at the end of every line. A semicolon is only needed when constructing arrays, suppressing output from a MATLAB command or to seperate commands on a single line.
+```Matlab
+disp(x) %this works fine
+```
 ---
 ### References
 <sub>
