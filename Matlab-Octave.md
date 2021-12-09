@@ -1,4 +1,4 @@
-Oops, forgot about this. Sorry
+Thank you, Connor
 ## Introduction
 Layout:
 1. Syntax & Semantics
@@ -26,22 +26,25 @@ Like Python, MATLAB does not need a semicolon (;) at the end of every line. A se
 ```Matlab
 disp(x) %this works fine
 ```
+Unlike all other languages we have looked at, MATLAB indexing starts with 1 instead of 0.
+```Matlab
+a(0) %Will not work
+a(1) %Gets the first index
+```
 ---
 ### References
 <sub>
 
+[Matrices and Arrays](https://www.mathworks.com/help/matlab/learn_matlab/matrices-and-arrays.html)
 
 </sub>
 
 ## Paradigms
 
-MATLAB also supports other paradigms such as:
-* Generic
-* Metaprogramming
-* Object Oriented
-* Reflection
-* Dataflow
-* Visual
+Through the use of external Toolbox's, MATLAB also supports other paradigms such as:
+* Concurrent
+* Constraints
+* Distributed
 
 | Language    | Functional  |Concurrent  |Object Oriented  |Imperative  |Reflection  |Metaprogramming  |Dataflow     |Generic     |Visual     |
 | ----------- | ----------- |----------- |-----------      |----------- |----------- |-----------      |-----------  |----------- |-----------|
@@ -59,9 +62,39 @@ MATLAB also supports other paradigms such as:
 </sub>
 
 ## Data Structures & Libraries
+In MATLAB, every data structure is just a matrix. For instance, an array is just a 1D matrix
 ```Matlab
 
 ```
+### Matrix
+### Array
+### Cell Array
+Cell array is a datatype indexed with cells. These cells do not have to be of the same type.
+```Matlab
+c = {42, "abcd"}
+c{1} %
+```
+### Table
+### Structure
+---
+### References
+<sub>
+
+[Cell Arrays](https://www.mathworks.com/help/matlab/cell-arrays.html?searchHighlight=array&s_tid=srchtitle_array_4)
+
+
+</sub>
+
+## Under The Hood
+
+---
+### References
+<sub>
+
+
+</sub>
+
+## Extra Notes
 ---
 ### References
 <sub>
@@ -117,22 +150,5 @@ MATLAB also supports other paradigms such as:
 [Convert double to int](https://www.mathworks.com/matlabcentral/answers/230683-how-can-i-convert-a-variable-whose-value-is-double-to-integer-or-to-float)
 
 [Find n Minimum Values in an Array?](https://www.mathworks.com/matlabcentral/answers/203652-find-n-minimum-values-in-an-array)
-
-</sub>
-
-## Under The Hood
-
----
-### References
-<sub>
-
-
-</sub>
-
-## Extra Notes
----
-### References
-<sub>
-
 
 </sub>
